@@ -1,2 +1,3 @@
 # skills-copilot-codespaces-vscode
-My clone repository
+
+A practice repository from a GitHub Copilot exercise.
